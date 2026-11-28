@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Week 3: Designing the Gameplay | Ready, Frame, Shoot!</title>
-  <meta name="description" content="Week 3 Game Design documentation for Ready, Frame, Shoot!: Level design, spatial terrain flow, challenges, and balancing.">
+  <meta name="description"
+    content="Week 3 Game Design documentation for Ready, Frame, Shoot!: Game level design, spatial layout, game flow, challenge progression, tuning tables, and asset planning.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <!-- Sticky Main Navigation -->
@@ -26,8 +31,15 @@
       <nav>
         <ul class="nav-menu">
           <li class="nav-item"><a href="index.html" class="nav-link">Overview</a></li>
-          <li class="nav-item"><a href="week1.html" class="nav-link">Week 1 <span class="nav-badge-pill">Birth</span></a></li>
-          <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+          <li class="nav-item"><a href="week1.html" class="nav-link">Week 1 <span
+                class="nav-badge-pill">Birth</span></a></li>
+          <li class="nav-item"><a href="week2.html" class="nav-link">Week 2 <span
+                class="nav-badge-pill">Mechanics</span></a></li>
+          <li class="nav-item"><a href="week3.html" class="nav-link active">Week 3 <span
+                class="nav-badge-pill">Gameplay</span></a></li>
+          <li class="nav-item"><a href="week4.html" class="nav-link">Week 4 <span
+                class="nav-badge-pill">Refinement</span></a></li>
+          <li class="nav-item"><a href="meetings-log.html" class="nav-link">Meetings Log</a></li>
           <li class="nav-item"><a href="evidence.html" class="nav-link">Evidence Log</a></li>
         </ul>
       </nav>
@@ -38,35 +50,400 @@
     <!-- Page Header -->
     <section class="page-header">
       <div class="page-header-inner">
-        <span class="page-week-indicator">Week 3 • Practical 003 Focus</span>
+        <span class="page-week-indicator">Week 3 • Practical 3 Focus</span>
         <h1 class="page-title">Designing the Gameplay</h1>
         <p class="page-description">
-          Scheduled practical session documentation: Terrain spatial layout, scenic viewpoint flow, quest pacing, and score calculation tuning.
+          Game level design, spatial layout, gameplay flowchart, challenge progression, EV scoring tuning, and 3D/audio
+          asset planning for Ready, Frame, Shoot!.
         </p>
       </div>
     </section>
 
     <div class="container">
-      <div class="card">
+
+      <!-- Content 1: Game Level Design -->
+      <section class="card" id="level-design">
         <div class="card-header">
           <div class="card-title-group">
-            <h2 class="card-title">Week 3 Milestone (Work in Progress)</h2>
+            <h2 class="card-title">3.1 Game Level Design (Wam Wei Kang)</h2>
           </div>
-          <span class="academic-pill">Practical 003</span>
+          <span class="academic-pill">Content 1</span>
         </div>
-        <p class="lead">
-          This section will document the spatial layout and progression design for <em>Ready, Frame, Shoot!</em> during Practical 003.
+
+        <h3>A. Level Layout &amp; Spatial Design</h3>
+        <p>
+          In <em>Ready, Frame, Shoot!</em>, there are two notable spatial designs during normal gameplay that can be
+          observed. The game operates mainly on a <strong>point-in-space design</strong>, where the player starts at the
+          tutorial level and has the ability to select 3 other levels without any restrictions on the level selection
+          order.
         </p>
-        <ul style="color: var(--text-secondary); padding-left: 1.25rem;">
-          <li>Top-down map of the outdoor terrain environment and photography zones.</li>
-          <li>Scaffolding difficulty progression from guided camera settings to independent capture.</li>
-          <li>Mathematical tuning table for photo grading tolerance (angles, distance, lighting).</li>
-          <li>3D asset budgeting for Unity terrain flora, terrain meshes, and lighting optimization.</li>
-        </ul>
-        <div style="margin-top: 1.5rem;">
-          <a href="week1.html" class="btn btn-primary btn-sm">← View Week 1: The Birth of Our Game</a>
+
+        <div class="diagram-container">
+          <img src="assets/Week3/Screenshot 2026-11-29 043954.png"
+            alt="Representation of level selection showcasing point in space spatial design"
+            style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+          <p class="diagram-caption"><strong>Figure 3.1:</strong> Representation of level selection showcasing
+            point-in-space spatial design.</p>
         </div>
-      </div>
+
+        <p>
+          Inside a level, a player is placed into a map that is divided into two different gameplay areas: the
+          <strong>level exploration area</strong> and the <strong>photography area</strong>. The (main quest objective
+          location) photography areas are indicated in the game in several ways:
+        </p>
+
+        <div class="grid-2" style="margin-top: 1rem;">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">1. Mini-map Indication</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              The main photo area is marked through a circle, visually showing the player the location of the photo area
+              relative to their character on the map.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 043957.png"
+                alt="Minimap reference picture from Genshin Impact, yellow circle indicates quest area"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.2:</strong> Minimap reference picture from <em>Genshin
+                  Impact</em>; yellow circle indicates quest area.</p>
+            </div>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Level 2 Mini-map Example</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              Sample mini-map layout displaying the objective location hint within Level 2.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 044007.png"
+                alt="Mini-map with objective location hint on level 2"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.3:</strong> Mini-map with objective location hint on Level 2
+                (sample example).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 1.25rem;">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">2. Subtle Audio &amp; Visual Cues</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              Upon entering a photo area, the player hears a noticeable sound cue (of a camera shutter) and sees
+              additional text hovering above the player's HUD to subtly alert them that they are stepping into the main
+              objective's location. This assists players in finding photo areas easily, respecting their time without
+              holding their hand too much.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 044012.png"
+                alt="In-game example of audible clue and visual clue from Zenless Zone Zero"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.4:</strong> In-game example of audible clue (sound waves) and
+                visual clue (on-screen text) (Reference from <em>Zenless Zone Zero</em>).</p>
+            </div>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">3. Linear Map / Level Layout Design</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">
+              Explorable areas are designed in a linear manner where main objectives (photo areas) cannot be missed by
+              players on their way. Many corridors and hallways are built as dead ends to prevent players from wandering
+              too far away from the core location.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 044016.png"
+                alt="Linear map layout reference from Dead Center in Left 4 Dead 2"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.5:</strong> Linear map layout (Reference from Dead Center in
+                <em>Left 4 Dead 2</em>).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-container" style="margin-top: 1.25rem;">
+          <img src="assets/Week3/Screenshot 2026-11-29 044022.png"
+            alt="Map layout with direct path guiding players towards a linear direction from de_dust2 in Counter Strike 2"
+            style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+          <p class="diagram-caption"><strong>Figure 3.6:</strong> Map layout with direct/straightforward path guiding
+            players towards a linear direction (Reference from <code>de_dust2</code> in <em>Counter-Strike 2</em>).</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>B. Level Layout</h3>
+        <div class="grid-2">
+          <div>
+            <p>
+              The current layout of Level 2 consists of a long hallway resembling a hallway found in typical low-income
+              apartments, with a colour scheme focused on a dim, dark, low-lit lighting design in the middle of the dead
+              of night. This is both an inspiration based on the model/prop asset pack's original scene reference and an
+              intentional design built towards the game's second challenge, where the player's goal is to focus on
+              capturing photos in a much dimmer setting compared to outdoors during daytime or full nighttime.
+            </p>
+            <p>
+              The next landmark in this demo level is the actual apartment that players can enter and explore. It
+              consists of the main living room and an additional closet/storage room that is comparably darker than the
+              rest of the level, showcasing different indoor lighting levels. As time progresses, the apartment scene is
+              expected to expand with more explorable areas, decorations, and details.
+            </p>
+          </div>
+          <div class="diagram-container" style="margin: 0;">
+            <img src="assets/Week3/Screenshot 2026-11-29 044028.png"
+              alt="Top down view floorplan layout of Level 2 Andrew's Apartment"
+              style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+            <p class="diagram-caption"><strong>Figure 3.7:</strong> Top-down view floorplan layout (current working
+              draft) of Level 2 “Andrew's Apartment” by WAM WEI KANG.</p>
+          </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>C. Level Activities</h3>
+        <div class="grid-2">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">Familiarizing with Level &amp; Atmosphere</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              With the second level being particularly eerie and unnerving due to its design and lighting, paired with a
+              surreal texture that puts the whole stage in a liminal space atmosphere, players are expected to stay
+              cautious and on their toes for the first few minutes until they slowly ease into comfortability.
+            </p>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Actual Photography Challenges (Main Objective)</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              The core design of the photography obstacles in this level is the lighting—purposefully designed to make
+              targets more difficult to focus and capture, as typical photographs would come out too dark or out of
+              focus, forcing players to switch their approach compared to the first level.
+            </p>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">Player Interactions &amp; NPC Dialogues</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              Players in this level receive all their main and side objectives via dialogues, which are designed
+              specifically to be unnerving and provide a sense of uncanny valley using their character texturing.
+            </p>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Side Objectives from Talking to NPCs</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              Specific NPCs, when talked to, provide the player with an optional side objective—a quest to take extra
+              photos of specific targets at designated locations. These are not crucial to primary progression, serving
+              as fun additional content for players to enjoy.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Content 2: Game Flow & Challenge Progression -->
+      <section class="card" id="game-flow">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title">3.2 Game Flow &amp; Challenge Progression (Josh Leong)</h2>
+          </div>
+          <span class="academic-pill">Content 2</span>
+        </div>
+
+        <h3>A. Gameplay Flowchart</h3>
+        <div class="diagram-container">
+          <img src="assets/Week3/Screenshot 2026-11-29 044032.png" alt="Gameplay Flowchart for Ready, Frame, Shoot!"
+            style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+          <p class="diagram-caption"><strong>Figure 3.8:</strong> Gameplay Flowchart for “Ready, Frame, Shoot!”.</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>B. Challenge Progression</h3>
+        <div class="grid-3">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Level 1 (Tutorial / Beginner)</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              An urban Tokyo-inspired city with some nature and a train track as a key landmark. Clear day lighting
+              makes it suitable as a tutorial and beginner stage.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 044036.png" alt="Sample Level 1 urban Tokyo inspired city"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.9:</strong> Sample Level 1 — Clear day urban Tokyo-inspired
+                city.</p>
+            </div>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">Level 2 (Intermediate)</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              A retro rundown apartment with dim lighting and plenty of dark corners. Suitable as a middle ground before
+              nighttime, while offering an entirely different atmosphere compared to the first level.
+            </p>
+            <div class="diagram-container" style="margin: 0.75rem 0 0 0; padding: 0.75rem;">
+              <img src="assets/Week3/Screenshot 2026-11-29 044040.png"
+                alt="Level 2 inspiration reference retro rundown apartment"
+                style="max-width: 100%; height: auto; border-radius: var(--radius-sm);">
+              <p class="diagram-caption"><strong>Figure 3.10:</strong> Level 2 (inspiration reference) — Retro rundown
+                apartment with dim lighting.</p>
+            </div>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: #f87171; margin-top: 0;">Level 3 (Final Challenge)</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0;">
+              A wooded forest area during a nighttime thunderstorm. Excellent as the final level of the game to test the
+              player's experience gained along the first two levels, introducing a brand new time of day alongside a
+              weather system to obscure the player's vision.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Content 3: Game Tuning & Asset Planning -->
+      <section class="card" id="game-tuning">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title">3.3 Game Tuning &amp; Asset Planning (Tan Owen)</h2>
+          </div>
+          <span class="academic-pill">Content 3</span>
+        </div>
+
+        <h3>A. Game Tuning &amp; Balancing</h3>
+        <div class="grid-2" style="margin-bottom: 1.5rem;">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">Lighting / Weather / Daytime</h4>
+            <ul style="font-size: 0.9rem; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 0;">
+              <li><strong>Daytime (Level 1):</strong> Bright outdoor open area with clear day weather, offering a clear
+                view and making challenges easily achievable.</li>
+              <li><strong>Indoor Dim (Level 2):</strong> Dimmed lights indoor areas (rundown apartment), tight hallways,
+                and dark rooms that make finding targets difficult and require external light sources.</li>
+              <li><strong>Night Rain (Level 3):</strong> Nighttime with rainy weather obstructs vision, making target
+                capture significantly more difficult and requiring players to seek sheltered locations.</li>
+            </ul>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Locations, Camera &amp; Objectives</h4>
+            <ul style="font-size: 0.9rem; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 0;">
+              <li><strong>Location / Levels:</strong> Each level provides a unique location scenario rather than relying
+                on repeated prefab rooms or terrain. Expected to launch with 3 distinct levels, each designed by a
+                different developer.</li>
+              <li><strong>Camera Setting:</strong> Players manually adjust <strong>ISO</strong>,
+                <strong>Aperture</strong>, and <strong>Shutter Speed</strong>, combined into an <strong>EV (Exposure
+                  Value)</strong> that determines image presentation and grading.
+              </li>
+              <li><strong>Main &amp; Side Objectives:</strong> Players tackle multiple NPC quests throughout all
+                levels—for example, Level 2 features an exclusive side quest to capture a photo of a ghost haunting the
+                apartments.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h4>Scoring &amp; EV Tuning Table</h4>
+        <p style="font-size: 0.92rem; color: var(--text-secondary);">
+          The amount of exposure in a given picture is measured by <strong>EV (Exposure Value)</strong>. The EV range
+          gives exposure scoring a more lenient zone instead of an exact fixed number so players do not have to retry if
+          they are slightly off.
+        </p>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Parameter</th>
+                <th>Perfect (100% Pts)</th>
+                <th>Good (75% Pts)</th>
+                <th>Passable (40% Pts)</th>
+                <th>Fail (0% Pts)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Exposure</strong></td>
+                <td>Total EV Deviation</td>
+                <td>&le; 0.3 stops</td>
+                <td>0.4 to 0.7 stops</td>
+                <td>0.8 to 1.3 stops</td>
+                <td>&gt; 1.3 stops</td>
+              </tr>
+              <tr>
+                <td><strong>Motion Blur</strong></td>
+                <td>Shutter Speed Offset</td>
+                <td>Exact or faster</td>
+                <td>-1 stop</td>
+                <td>-2 stops</td>
+                <td>&le; -3 stops</td>
+              </tr>
+              <tr>
+                <td><strong>Depth of Field</strong></td>
+                <td>Aperture Offset</td>
+                <td>&le; 0.3 stops</td>
+                <td>0.4 to 1.0 stop</td>
+                <td>1.1 to 2.0 stops</td>
+                <td>&gt; 2.0 stops</td>
+              </tr>
+              <tr>
+                <td><strong>Noise / Grain</strong></td>
+                <td>ISO Ceiling</td>
+                <td>At or below target</td>
+                <td>+1 stop</td>
+                <td>+2 stops</td>
+                <td>+3 stops</td>
+              </tr>
+              <tr>
+                <td><strong>Composition</strong></td>
+                <td>Center Distance (% of frame)</td>
+                <td>&le; 0.3</td>
+                <td>4% to 8%</td>
+                <td>9% to 15%</td>
+                <td>&gt; 15%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>B. Game Asset Planning</h3>
+        <div class="grid-2">
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">3D Models</h4>
+            <ul style="font-size: 0.9rem; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 0;">
+              <li>PSX Mega Pack by Pizza Doggy</li>
+              <li><a href="https://ne-k1t.itch.io/low-poly-character" target="_blank" rel="noopener">Low-Poly Character
+                  (itch.io)</a></li>
+              <li>Camera 01 - Free CC0 GLB 3D Prop by Eclair Assets</li>
+              <li>Stylized Character Female | 3D 人形角色 | Unity Asset Store</li>
+              <li>First Person + Third Person | Character Controllers | 3D Characters | Unity Asset Store</li>
+            </ul>
+          </div>
+
+          <div
+            style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">UI, Audio, Animations &amp; VFX</h4>
+            <ul style="font-size: 0.9rem; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 0;">
+              <li><strong>UI Assets:</strong> Xelu's FREE Controller Prompts; Unity URP Tutorial | Camera Stacking to
+                Fix FPS Viewmodel Clipping</li>
+              <li><strong>Audio:</strong> Zapsplat, Library of Game Sounds (OpenGameArt.org), Freesound</li>
+              <li><strong>Animations:</strong> Mixamo (Crawl, Crawl Idle, Crouch, Crouch Idle)</li>
+              <li><strong>Visual Effects:</strong> Low-poly Particle Effects</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
     </div>
   </main>
 
@@ -84,6 +461,8 @@
         <ul>
           <li><a href="index.html">Overview &amp; Concept</a></li>
           <li><a href="week1.html">Week 1: The Birth of Our Game</a></li>
+          <li><a href="week2.html">Week 2: How Our Game Works</a></li>
+          <li><a href="week3.html">Week 3: Designing the Gameplay</a></li>
         </ul>
       </div>
 
@@ -104,4 +483,5 @@
 
   <script src="js/main.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,165 @@
+Content 1: Game Level Design
+A. Level Layout & Spatial Design
+In Ready, Frame, Shoot! There are two notable spatial designs during normal gameplay that can be observed.
+
+The game operates mainly on a point in space design, where the player starts at the tutorial level, and has the ability to select 3 other levels without any restrictions on the level selection order. 
+
+
+Figure 3.1 - Representation of level selection showcasing point in space spatial design
+
+Inside a level, a player is placed into a map that is divided into two different gameplay areas: 
+the level exploration area and the photography area.
+
+
+The (main quest objective location) photography area are indicated in the game in several ways:
+Mini-map indication. The main photo area will be marked through a circle, showing to the player the location of the photo area relative to the map of their character visually.
+
+Figure 3.2 - Minimap reference picture from Genshin Impact, yellow circle indicates quest area
+
+
+Figure 3.3 - Mini-map with objective location hint on level 2 (sample example)
+
+
+Subtle audio and visual cues. Upon entering a photo area, the player hears a noticeable sound cue (of a camera shutter) and an additional text that hovers above the player’s HUD to subtly alert the player regarding the area that they are stepping in, is the main objective’s location. 
+
+This is aimed at assisting players to easily find the photo areas and complete their main objective both to respect the player’s time and to not hold the player’s hand too much. 
+
+
+Figure 3.4 - In-game example of audible clue (sound waves) and visual clue (on screen text) (Reference from Zenless Zone Zero)
+
+
+
+Linear map/level layout design. Explorable areas are designed in a linear manner where main objectives (photo areas) cannot be missed by players on their way, where many corridors and hallways are built to be dead ends to prevent players from wandering too far away from the core location.
+
+Figure 3.5 - Linear map layout (Reference from Dead Center in Left for Dead 2)
+
+
+Figure 3.6 - Map layout with direct/straightforward path guiding players towards a linear direction. (Reference from de_dust2 in Counter Strike 2)
+B. Level Layout
+
+Figure 3.4 - Top down view floorplan layout (current working draft) of Level 2 “Andrew’s Apartment” by WAM WEI KANG.
+
+The current layout of Level 2 consists of a long hallway resembling a hallway found in typical low income apartments, with a colour scheme design focused on a dim/dark/low lit lighting design at the middle of the dead of night. This is both an inspiration based on the model/prop asset pack’s original scene reference and an intentional design built towards the game’s second challenge where the player's goal at this level is to focus on capturing photos in a much dimmer setting as to taking photos outdoors during day time or full night time.
+
+Focusing the next landmark in this demo level, is the actual apartment that players can enter and explore, it consists of the main living room and an additional closet/storage room that is comparably darker than the rest of the level. This is to showcase different indoor lighting levels. As time progresses; the apartment scene is expected to expand in terms of more explorable areas and more decoration and details.
+
+
+C. Level Activities
+Show what players will do in different areas of the level.
+
+Familiarizing themselves with the level and its atmosphere
+With the second level being particularly eerie and unnerving due to the nature of its design and lighting, paired with a surreal texture that puts the whole stage in a liminal space atmosphere, players are expected to stay cautious and on their toes for the first initial few minutes until they slowly ease into comfortability. 
+
+
+Actual photography challenges (Main Objective)
+The core design with the photography obstacles in this level is of course, the lighting, purposefully designed to make targets more difficult to be focused and captured, as typical photographs would come out too dark or out of focus, forcing players to switch their approach compared to the first level in order to meet their objective.
+
+
+Player’s interactions and NPC dialogues 
+Players in this level will receive all their main and side objectives via dialogues, which are designed specifically to be unnerving and provide a sense of uncanny valley using their character texturing.
+
+
+Side objectives from talking to NPCs
+Specific NPCs, when talked to, will provide the player with an optional side objective, a quest to take extra photos of specific targets at designated locations. These are not crucial to the primary progression of the game or the level, as it serves for a little fun additional content for players to enjoy.
+
+
+Content 2: Game Flow &Challenge Progression
+A. Gameplay Flowchart
+
+Figure 3.5 - Gameplay Flowchart for “Ready, Frame, Shoot!”
+
+
+B. Challenge Progression
+A challenge progression chart, illustrated sequence or level-by-level comparison can be used for explanation.
+
+Figure 3.6.1 - Sample Level 1, an urban Tokyo inspired city with some nature and a train track as a key landmark. Clear day, suitable as a tutorial and a beginner stage.
+
+
+Figure 3.6.2 - Level 2 (inspiration reference), a retro rundown apartment with dim lighting and plenty of dark corners. Suitable as a middle ground between night time, while offering an entirely different atmosphere compared to the first level.
+
+
+Figure 3.6.3 - Level 3 (inspiration reference), a wooded forest area during a night time thunderstorm. Excellent as the final level of the game to test the player’s experience gained along the first two levels, as it introduces a brand new time of the day; alongside a weather system to obscure the player’s vision, compared to the previous two levels.
+
+Content 3: Game Tuning & Asset Planning
+A. Game Tuning & Balancing
+
+Lighting/Weather/Daytime. 
+Bright outdoor open area with clear day weather, offering a clear view and making challenges easily achievable.
+Dimmed lights indoor areas (rundown apartment), tight hallways and dark rooms that makes finding targets difficult and requires external source of light to capture targets and complete objectives
+Night time with rainy weather obstructs vision, making target capture significantly more difficult, requiring players to adjust and seek for a suitable location to be sheltered.
+Location / Levels 
+Each level provides a unique location scenario, giving players the visual satisfaction of exploring new places rather than relying on a fixed template area or repeated use of prefab rooms or terrain. Currently, the game is expected to release on launch with three different levels, each with its own charm and design by each developer.
+Camera Setting
+The most crucial component and gameplay mechanic of the game, players are expected to manually adjust and manipulate the lighting of the game, with the settings being: ISO; Aperture; and Shutter Speed. These will be combined and calculated into a value called EV and directly play into how the image is presented and how the player’s scores are graded.
+Main and side objectives
+To complete the game, players are expected to tackle multiple NPCs’ quests and requests throughout all levels, every level is designed by a different developer and so are the main and side objectives. This gives the player a taste of different gameplay goals to accomplish for every level, for example level 2 can have an exclusive side quest where players can attempt to capture a photo of a ghost haunting the apartments, as it fits the atmosphere. While other levels could have its own gimmick and quest scenarios that fit its map design.
+
+
+
+
+
+
+
+Scoring 
+The amount of exposure in a given picture is measured by EV (Exposure Value).
+The tuning table for each different metric for different quest is stated below:
+
+Metric
+Parameter
+Perfect (100% Pts)
+Good (75% Pts)
+Passable (40% Pts)
+Fail (0% Pts)
+Exposure
+Total EV Deviation
+<=0.3stops
+0.4 to 0.7stops
+0.8 to 1.3stops
+>1.3stops
+Motion Blur
+Shutter Speed Offset
+Exact or faster
+-1stop
+-2stops
+<=-3stops
+Depth of Field
+Aperture Offset
+<=0.3stops
+0.4 to 1.0stop
+1.1 to 2.0stops
+>2.0 stops
+Noise / Grain
+ISO Ceiling
+At or below target
++1stop
++2stops
++3stops
+Composition
+Center Distance (% of frame)
+<= 0.3
+4% to 8%
+9% to 15%
+> 15%
+
+The range of the EV gives the scoring of the picture’s exposure a more lenient zone instead of an exact fixed number so that the players won't have to retry in order to get a perfect score if they are 1 small value off.
+
+B. Game Asset Planning
+Identify the main assets required to develop the game. Consider:
+3D Models: 
+PSX Mega Pack by 🍕 Pizza Doggy
+https://ne-k1t.itch.io/low-poly-character 
+Camera 01 - Free CC0 GLB 3D Prop by Eclair Assets 
+Stylized Character Female | 3D 人形角色| Unity Asset Store 
+First Person + Third Person | Character Controllers | 3D Characters | Unity Asset Store 
+UI Assets: 
+Xelu's FREE Controller Prompts 
+Unity URP Tutorial | Camera Stacking to Fix FPS Viewmodel Clipping 
+Audio:
+Zapsplat 
+Library of Game Sounds | OpenGameArt.org 
+Freesound 
+Animations: 
+Mixamo (Crawl, Crawl Idle, Crouch, Crouch Idle)
+Visual Effects: 
+Low-poly Particle Effects
+

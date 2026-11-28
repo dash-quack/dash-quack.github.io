@@ -1,0 +1,58 @@
+Summary of Design Process
+Our Choice
+Following our teammate’s adventurous visit to Japan for 10 days, he discovered the joy and challenges that is to capture the breathtaking Japan sceneries, like their streets; architecture; nature; in its mesmerizing lighting. Between the choices of a cheaply humoured horror game based on our university: TARUMT, and an overly complex religion and sub culture focused taboo video game, the team decided it was feasible to proceed with Owen’s camera-themed game as it is both a concept naturally accepted by everyone; and a technically achievable game to create in a short amount of time.
+
+The goal with the game’s pitching on day one was straightforward, to educate and bring forth the three main components of a digital camera’s settings, to capture the best possible photo under specific lighting conditions: ISO; Aperture; Shutter Speed, forming the Exposure Triangle and completing the composition needed to nail photography theory, for surface beginners.
+
+Alongside the players’ enjoyment of the game, we wanted the player to have the experience of a photographer travelling the world, taking clear pictures regardless of the many environmental concerns, through their understanding of camera settings and basic photo compositions. 
+Through those experiences, the player will gain more understanding of the topic through the perceived learning process.
+
+Proposed Game Flow
+The player character was always designed from the start to be themselves, to represent the actual player who is experiencing the gameplay. Hence, there are no needs for any roleplaying mechanics or roles for the player to take on. This is purposefully designed to treat the player as themselves, as if the game is teaching the player directly, like an interactive guide disguised as a video game.
+
+Despite the title of the game and its actual gameplay being summed up to just the player walking around and clicking one button to take photos, the emphasis is focused onto the aesthetics and visual representation, prioritizing the player’s user experience. Players are given straightforward main and side objectives, then to take photos of said objectives under specific camera settings and locations. To alleviate this experience, the game depends much of its design using photorealism and retroscoping real life media.
+
+The game flow briefly summarized as follows:
+Select level from the main menu screen.
+The player loads into the level and explores briefly by walking around the stage.
+Players discover their first NPC of the level and interact with them, providing players their main objective of the level.
+The player continues to explore the map following the hints provided by the NPC to discover the “photo area” which is a predesignated area for the players to capture the photo from the best angle possible.
+The subject is found on the scene, and camera settings are adjusted accordingly to match the lighting conditions, and the player takes the shot.
+A polaroid prints out of the camera where it is given a grade based on the performance and settings on the camera done by the player.
+Players at this point are free to continue and explore the rest of the location for any secrets or additional side objectives, or take their leave for the next level and repeat the game flow process again.
+
+
+Game Levels
+In Ready, Frame, Shoot!, players select levels in the menu, travelling from point to point in the world to reach the different locations of the game world.
+
+For each level, the players are opted to explore the game space and find the designated NPCs to obtain quests, then find the indicated photo area through the various hints and guidance the game provides. 
+
+As previously mentioned, the game focuses on teaching players about basic digital camera photography via three main components, the exposure triangle and composition. Using this, three levels designed and handcrafted by every member of the team play into different scenarios and locations to put the player's skills to the test. 
+
+The first and starting level of the game, created by Tan Owen: A bright sunny day in an urban Tokyo-inspired street, with some parts of nature and its greenery, and a passing train as a key landmark. Perfect for newbies to practice their new tools and familiarize themselves with the game mechanics in a calm and warm environment. 
+
+With the second level - “Andrew’s Apartments” created by Wam Wei Kang being in a tight; rundown; dimmed environment that is an apartment complex, making players feel uneasy but not entirely swallowed by the darkness of the night, this puts the players in a scenario where they would have to focus on adjusting their camera settings to capture semi-lit subjects. 
+
+On the final level created by Josh Leong, the stage is set to be in the dead of night paired with a rainstorm, obscuring the player’s vision and heavily testing the player’s skills and abilities learnt from previous two levels. As players navigate to search for their subjects in the dark and rain, this level serves to be the final challenge and testament of the player’s skills.
+Design Improvements
+Improvement
+Reason
+Adding side objectives
+Extra playability and content to prevent over-linearly gameplay.
+Retroscopped hand models for an FPS-styled viewmodel
+Strengthen visual feedback upon interaction and provide more immersive experience.
+Separation of Tutorial level and Game level
+Leaves a stronger distinction between actual gameplay and guided gameplay. 
+
+Allows the player to also experience one more game level on their own for playability.
+
+Table 4.1 Design Improvements since the proposal of design ideas in the previous weeks
+
+Final Review on Our Game Idea
+Ready, Frame, Shoot! is a game where the player is a travelling photographer, aimed to take pictures under various challenging conditions. 
+
+The primary purpose of the game is to provide a beginning learning platform for players to learn to adjust camera settings and basic photography compositions, solidifying their understanding to take clear pictures in varying environments.
+
+Players not only will be challenged to apply their understanding of the exposure triangle and photo composition, there are side quests for them to explore the game levels to find different subjects to take photos of.
+
+

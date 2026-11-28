@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Week 4: Improving Our Game Design | Ready, Frame, Shoot!</title>
-  <meta name="description" content="Week 4 Game Design documentation for Ready, Frame, Shoot!: Peer critique, iterations, before vs. after comparisons, and final review.">
+  <meta name="description"
+    content="Week 4 Game Design documentation for Ready, Frame, Shoot!: Summary of design process, proposed game flow, game levels, design improvements, and final review.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <!-- Sticky Main Navigation -->
@@ -26,8 +31,15 @@
       <nav>
         <ul class="nav-menu">
           <li class="nav-item"><a href="index.html" class="nav-link">Overview</a></li>
-          <li class="nav-item"><a href="week1.html" class="nav-link">Week 1 <span class="nav-badge-pill">Birth</span></a></li>
-          <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
+          <li class="nav-item"><a href="week1.html" class="nav-link">Week 1 <span
+                class="nav-badge-pill">Birth</span></a></li>
+          <li class="nav-item"><a href="week2.html" class="nav-link">Week 2 <span
+                class="nav-badge-pill">Mechanics</span></a></li>
+          <li class="nav-item"><a href="week3.html" class="nav-link">Week 3 <span
+                class="nav-badge-pill">Gameplay</span></a></li>
+          <li class="nav-item"><a href="week4.html" class="nav-link active">Week 4 <span
+                class="nav-badge-pill">Refinement</span></a></li>
+          <li class="nav-item"><a href="meetings-log.html" class="nav-link">Meetings Log</a></li>
           <li class="nav-item"><a href="evidence.html" class="nav-link">Evidence Log</a></li>
         </ul>
       </nav>
@@ -38,35 +50,149 @@
     <!-- Page Header -->
     <section class="page-header">
       <div class="page-header-inner">
-        <span class="page-week-indicator">Week 4 • Practical 004 Focus</span>
+        <span class="page-week-indicator">Week 4 • Practical 4 Focus</span>
         <h1 class="page-title">Improving Our Game Design</h1>
         <p class="page-description">
-          Scheduled practical session documentation: Peer critique, heuristic evaluation, iterative before/after refinements, and final design synthesis.
+          Summary of our design process, proposed game flow, handcrafted game levels, key design improvements, and final review for Ready, Frame, Shoot!.
         </p>
       </div>
     </section>
 
     <div class="container">
-      <div class="card">
+
+      <!-- Section 1: Summary of Design Process -->
+      <section class="card" id="design-process">
         <div class="card-header">
           <div class="card-title-group">
-            <h2 class="card-title">Week 4 Milestone (Work in Progress)</h2>
+            <h2 class="card-title">4.1 Summary of Design Process</h2>
           </div>
-          <span class="academic-pill">Practical 004</span>
+          <span class="academic-pill">Design Process</span>
         </div>
-        <p class="lead">
-          This section will document the peer reviews, iterative refinements, and final GDD consolidation for <em>Ready, Frame, Shoot!</em> during Practical 004.
+
+        <h3>Our Choice</h3>
+        <p>
+          Following our teammate's adventurous visit to Japan for 10 days, he discovered the joy and challenges of capturing breathtaking Japanese sceneries—streets, architecture, and nature—in mesmerizing lighting. Between the choices of a cheaply humoured horror game based on our university (TARUMT) and an overly complex religion- and subculture-focused taboo video game, the team decided it was feasible to proceed with Owen's camera-themed game, as it is both a concept naturally accepted by everyone and a technically achievable game to create in a short amount of time.
         </p>
-        <ul style="color: var(--text-secondary); padding-left: 1.25rem;">
-          <li>Heuristic evaluation and peer testing feedback on camera controls and readability.</li>
-          <li>Side-by-side Before/After comparisons of viewfinder UI and scoring tolerances.</li>
-          <li>Executive Game Design Document (GDD) synthesis for 3D Game Programming.</li>
-          <li>Final digital portfolio submission audit.</li>
-        </ul>
-        <div style="margin-top: 1.5rem;">
-          <a href="week1.html" class="btn btn-primary btn-sm">← View Week 1: The Birth of Our Game</a>
+        <p>
+          The goal with the game's pitching on day one was straightforward: to educate and bring forth the three main components of a digital camera's settings to capture the best possible photo under specific lighting conditions—<strong>ISO</strong>, <strong>Aperture</strong>, and <strong>Shutter Speed</strong>—forming the <strong>Exposure Triangle</strong> and completing the composition needed to nail photography theory for beginners.
+        </p>
+        <p>
+          Alongside the players' enjoyment of the game, we wanted the player to experience being a photographer travelling the world, taking clear pictures regardless of environmental concerns through their understanding of camera settings and basic photo compositions. Through those experiences, the player gains a deeper understanding of the topic through the perceived learning process.
+        </p>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>Proposed Game Flow</h3>
+        <p>
+          The player character was always designed from the start to be themselves, representing the actual player experiencing the gameplay. Hence, there is no need for roleplaying mechanics or roles for the player to take on. This is purposefully designed to treat the player as themselves, as if the game is teaching the player directly—like an interactive guide disguised as a video game.
+        </p>
+        <p>
+          Despite the title of the game and its actual gameplay being summed up as the player walking around and clicking one button to take photos, emphasis is placed on aesthetics and visual representation, prioritizing user experience. Players are given straightforward main and side objectives to take photos under specific camera settings and locations, supported by photorealism and rotoscoping real-life media.
+        </p>
+
+        <div style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-top: 1rem;">
+          <h4 style="color: var(--accent-teal); margin-top: 0;">Core Game Flow Sequence</h4>
+          <ol style="font-size: 0.92rem; padding-left: 1.25rem; color: var(--text-secondary); margin-bottom: 0;">
+            <li>Select level from the main menu screen.</li>
+            <li>The player loads into the level and explores briefly by walking around the stage.</li>
+            <li>Players discover their first NPC of the level and interact with them, providing the main objective of the level.</li>
+            <li>The player continues to explore the map following hints provided by the NPC to discover the “photo area” (a predesignated area to capture the photo from the best angle possible).</li>
+            <li>The subject is found on the scene, camera settings are adjusted accordingly to match the lighting conditions, and the player takes the shot.</li>
+            <li>A polaroid prints out of the camera, where it is given a grade based on the performance and camera settings chosen by the player.</li>
+            <li>Players are free to continue exploring the rest of the location for secrets or additional side objectives, or leave for the next level and repeat the game flow process.</li>
+          </ol>
         </div>
-      </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 2rem 0;">
+
+        <h3>Game Levels</h3>
+        <p>
+          In <em>Ready, Frame, Shoot!</em>, players select levels in the menu, travelling from point to point in the world to reach different locations. For each level, players explore the game space, find designated NPCs to obtain quests, and locate the indicated photo area through hints and guidance. Three handcrafted levels, each designed by a member of the team, put the player's skills to the test:
+        </p>
+
+        <div class="grid-3" style="margin-top: 1rem;">
+          <div style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-teal); margin-top: 0;">Level 1 — Tan Owen</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              A bright sunny day in an urban Tokyo-inspired street, featuring nature, greenery, and a passing train as a key landmark. Perfect for beginners to practice their new tools and familiarize themselves with the game mechanics in a calm, warm environment.
+            </p>
+          </div>
+
+          <div style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: var(--accent-gold-light); margin-top: 0;">Level 2 — Wam Wei Kang</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              “Andrew's Apartments” is set in a tight, rundown, dimmed apartment complex, making players feel uneasy without being entirely swallowed by darkness. Players must focus on adjusting their camera settings to capture semi-lit subjects.
+            </p>
+          </div>
+
+          <div style="background: var(--bg-subtle); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <h4 style="color: #f87171; margin-top: 0;">Level 3 — Josh Leong</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0;">
+              Set in the dead of night paired with a rainstorm, obscuring the player's vision and heavily testing the skills and abilities learned from the previous two levels. Navigating in the dark and rain serves as the final challenge and testament of the player's skills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Design Improvements -->
+      <section class="card" id="design-improvements">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title">4.2 Design Improvements</h2>
+          </div>
+          <span class="academic-pill">Iteration</span>
+        </div>
+
+        <p style="font-size: 0.92rem; color: var(--text-secondary);">
+          <strong>Table 4.1:</strong> Design improvements since the proposal of design ideas in the previous weeks.
+        </p>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Improvement</th>
+                <th>Reason</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Adding side objectives</strong></td>
+                <td>Extra playability and content to prevent overly linear gameplay.</td>
+              </tr>
+              <tr>
+                <td><strong>Rotoscoped hand models for an FPS-styled viewmodel</strong></td>
+                <td>Strengthen visual feedback upon interaction and provide a more immersive experience.</td>
+              </tr>
+              <tr>
+                <td><strong>Separation of Tutorial level and Game level</strong></td>
+                <td>Leaves a stronger distinction between actual gameplay and guided gameplay, and allows the player to experience one more game level on their own for playability.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3: Final Review on Our Game Idea -->
+      <section class="card" id="final-review">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title">4.3 Final Review on Our Game Idea</h2>
+          </div>
+          <span class="academic-pill">Conclusion</span>
+        </div>
+
+        <p>
+          <em>Ready, Frame, Shoot!</em> is a game where the player is a travelling photographer, aimed at taking pictures under various challenging conditions.
+        </p>
+        <p>
+          The primary purpose of the game is to provide a beginner-friendly learning platform for players to learn how to adjust camera settings and basic photography compositions, solidifying their understanding of how to take clear pictures in varying environments.
+        </p>
+        <p style="margin-bottom: 0;">
+          Players will not only be challenged to apply their understanding of the exposure triangle and photo composition, but also enjoy side quests where they explore the game levels to find different subjects to photograph.
+        </p>
+      </section>
+
     </div>
   </main>
 
@@ -84,6 +210,9 @@
         <ul>
           <li><a href="index.html">Overview &amp; Concept</a></li>
           <li><a href="week1.html">Week 1: The Birth of Our Game</a></li>
+          <li><a href="week2.html">Week 2: How Our Game Works</a></li>
+          <li><a href="week3.html">Week 3: Designing the Gameplay</a></li>
+          <li><a href="week4.html">Week 4: Improving Our Game Design</a></li>
         </ul>
       </div>
 
@@ -104,4 +233,5 @@
 
   <script src="js/main.js"></script>
 </body>
+
 </html>
