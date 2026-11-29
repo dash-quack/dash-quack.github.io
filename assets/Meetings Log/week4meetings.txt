@@ -1,0 +1,33 @@
+Meeting Minutes/Records 4
+1) Meeting Details
+Date : 27/11/2026 (Friday)
+Time : 1.00pm - 3.00pm (2 hours)
+Mode of Meeting (Online/Physical) : Physical
+Location : Library Floor G          
+Attendees : Josh Leong Wing Seong, Tan Owen, Wam Wei Kang
+Attendance : All present
+
+2) Agenda
+Additional features to the game
+Development Task Allocation 
+
+3) Meeting Record
+Additional features to the game
+	Proposed by Tan Owen, the team discussed the additional features to be added into the game that serves as a last and final addition to the game idea. 
+
+Additional Features 
+Brief Description
+Final Decision of the Team
+Photo Album
+The player should have the ability to view their past taken pictures
+Accepted, the team view this as one of the basis of a photography game.
+Game Data Persistence
+The player can start from where they had left the game
+Rejected, the team agreed it has lesser priority, in regards to the short development period
+Debug Mode
+A feature that allows convenience of debugging the game within Play Mode
+Accepted, the team believes it can benefit the flow of presentation as well.
+
+Table 4.1 Additional features to be discussed before their initial development
+
+It is agreed upon that any additions proposed beyond this point in time will be postponed indefinitely until there are opportunities for further polishing.
